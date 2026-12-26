@@ -1,0 +1,5 @@
+The R console is made of other people's open-source work, unchanged, and a page of our own:
+
+webR 0.6.0, R compiled to run in a browser (MIT)             https://github.com/r-wasm/webr           LICENSE-webR.txt
+R 4.6.0, inside webR (GPL; source code at webR's address)    https://www.r-project.org                LICENSE-R.txt
+CodeMirror 6, the code editor (MIT)                          https://codemirror.net                   LICENSE-CodeMirror.txt
